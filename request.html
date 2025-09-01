@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blood Bank</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="icon">
+        <a href="./index.html"><img src="./images/icon.png" /></a>
+        <a href="./index.html">
+          <h1>BL<span>OO</span>D &nbsp;Bank</h1>
+        </a>
+      </div>
+      <div class="list">
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./donate.html">Donate</a></li>
+          <li><a href="#" class="nav-list">Request</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="login">
+        <button><a href="./login.html">Login</a></button>
+      </div>
+    </header>
+    <section class="reqfirst">
+      <div>
+        <p class="reqfirstp1">Urgent Blood Requests</p>
+        <p class="reqfirstp2">
+          Need blood for a loved one? Fill out the request form below and we'll
+          do our best to help as fast as possible.
+        </p>
+      </div>
+    </section>
+    <section class="reqsecondsection">
+    <div class="reqsecond">
+      <form action="./thanks.html">
+        <div class="reqsecondhd">
+        <h1>Blood Request Form</h1>
+      </div>
+      <div class="reqsecondform">
+        <div class="reqsecondformname">
+          <label for="name">
+            Patient's Full Name
+            <input
+              type="text"
+              id="name"
+              required
+              placeholder="Enter Patient's Full Name"
+            />
+          </label>
+        </div>
+        <div class="reqsecondselect">
+          <label for="selectblood"
+            >Required Blood Group
+            <select id="selectblood" required>
+              <option value="" selected hidden disabled>--Select--</option>
+              <option value="o+">O+</option>
+              <option value="o-">O-</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+            </select>
+          </label>
+        </div>
+        <div class="reqsecondformqty">
+          <label for="qty">
+            Units Needed
+            <input type="number" id="qty" required placeholder="e.g. 2" />
+          </label>
+        </div>
+        <div class="reqsecondformhosname">
+          <label for="hosname">
+            Hospital Name
+            <input type="text" id="hosname" required placeholder="Enter Hospital Name" />
+          </label>
+        </div>
+        <div class="reqsecondformhosadd">
+          <label for="hosaddress">
+            Hospital Address
+            <input type="text" id="hosaddress" required placeholder="Enter Hospital Address" />
+          </label>
+        </div>
+        <div class="reqsecondformcity">
+          <label for="reqcity">
+            City
+            <input type="text" id="reqcity" required placeholder="Enter Your City" />
+          </label>
+        </div>
+        <div class="reqsecondformcontact">
+          <label for="reqcontact">
+            Contact Number
+            <input type="number" id="reqcontact" required placeholder="Enter Your Contact Number" />
+          </label>
+        </div>
+        <div class="reqsecondformemail">
+          <label for="reqmail">
+            Email
+            <input type="email" id="reqmail" placeholder="Enter Email (optional)" />
+          </label>
+        </div>
+        <div class="reqsecondforadditional">
+          <label for="reqadditional">
+            Additional Notes
+            <textarea id="reqadditional" rows="90" cols="10" placeholder="Any Extra Information... (optional)"></textarea>
+          </label>
+        </div>
+        <div>
+          <button>Submit Request</button>
+        </label>
+        </div>
+      </div>
+      </form>
+      </div>
+    </section>
+    <section class="reqthird"></section>
+    <footer>
+        <div>
+            <p>&copy 2025 Blood Bank by Anees. All rights reserved</p>
+        </div>
+    </footer>
+  </body>
+</html>

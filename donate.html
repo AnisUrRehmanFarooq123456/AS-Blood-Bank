@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blood Bank</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="icon">
+        <a href="./index.html"><img src="./images/icon.png" /></a>
+        <a href="./index.html">
+          <h1>BL<span>OO</span>D &nbsp;Bank</h1>
+        </a>
+      </div>
+      <div class="list">
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="#" class="nav-list">Donate</a></li>
+          <li><a href="./request.html">Request</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="login">
+        <button><a href="./login.html">Login</a></button>
+      </div>
+    </header>
+    <section class="donatefirst">
+      <div>
+        <p class="donatefirstp1">Become a Lifesaver</p>
+        <p class="donatefirstp2">
+          Just one pint of your blood can save up to three lives. Your
+          contribution is powerful, simple and vital.
+        </p>
+      </div>
+    </section>
+    <section class="donatesecond">
+      <div>
+        <div></div>
+        <img src="./images/blood-drop.png" alt="" />
+        <p class="donatesecondp1">Help Someone In Need</p>
+        <p class="donatesecondp2">
+          Your donation could be the reason someone sees tomorrow.
+        </p>
+      </div>
+      <div>
+        <div></div>
+        <img src="./images/health-check.png" alt="" />
+        <p class="donatesecondp1">Free Health Check</p>
+        <p class="donatesecondp2">
+          Before donation, we perform a basic health check which is free.
+        </p>
+      </div>
+      <div>
+        <div></div>
+        <img src="./images/schedule.png" alt="" />
+        <p class="donatesecondp1">It Takes 15 Minutes</p>
+        <p class="donatesecondp2" id="donateform">
+          It doesn't take much to save a life just your time and your heart.
+        </p>
+      </div>
+    </section>
+    <section class="donatethird">
+      <h1>Donor Registeration Form</h1>
+      <form action="./thanks.html">
+        <div>
+          <label for="fullname">Full Name
+            <input type="text" id="fullname" required placeholder="Enter Your Full Name">
+        </label>
+        </div>
+        <label for="selectblood">Blood Group
+            <select id="selectblood" required>
+                <option value="" selected hidden disabled>--Select--</option>
+                <option value="o+">O+</option>
+                <option value="o-">O-</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+            </select>
+        </label>
+          <div>
+                    <label for="phone-number">Phone Number
+            <input type="number" id="phone-number" required placeholder="Enter Your Phone Number">
+        </label>
+          </div>
+        </label>
+        <div>
+          <label for="mail">Email
+            <input type="email" id="mail" required placeholder="Enter Your Email Address">
+        </label>
+        </div>
+        <div>
+          <label for="date">Available Date
+            <input type="date" required id="date">
+        </label>
+        </div>
+        <div>
+          <button>Register as Donor</button>
+        </label>
+        </div>
+      </form>
+    </section>
+    <footer>
+        <div>
+            <p>&copy 2025 Blood Bank by Anees. All rights reserved</p>
+        </div>
+    </footer>
+  </body>
+</html>
